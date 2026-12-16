@@ -8,7 +8,8 @@ import org.springframework.web.servlet.ModelAndView;
 
 @Controller
 public class EmployeeController {
-//	
+
+//	Using Model--------------------------------------
 //	@GetMapping("/employee")
 //	public String returnData(Model model) {
 //		Employee e =new Employee();
@@ -18,7 +19,7 @@ public class EmployeeController {
 //    	return "employee.jsp";
 //	}
 	
-//	using Model Map
+//	using Model Map--------------------------------------
 //	@GetMapping("/employee")
 //	public String returnData(ModelMap modelMap) {
 //		Employee e =new Employee();
@@ -29,7 +30,7 @@ public class EmployeeController {
 //	}
 	
 	
-//	Using ModelAndView 
+//	Using ModelAndView--------------------------------------
 	@GetMapping("/employee")
 	public ModelAndView returnData(ModelAndView model) {
 		Employee e =new Employee();
