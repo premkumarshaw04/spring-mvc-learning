@@ -2,6 +2,7 @@
 <section name="Workbench">
 	<section name="MavenProjectWizardLocationPage">
 		<list key="location">
+			<item value="C:\Users\ps690\OneDrive\Desktop\Spring_MVC\jsp-to-controller\src\main\java\in\newton\AppConfig.java"/>
 			<item value="C:\Users\ps690\OneDrive\Desktop\Spring_MVC\employee-management\src\main\java\in\newton\EmployeeController.java"/>
 		</list>
 		<list key="projectNameTemplate">
@@ -26,6 +27,7 @@
 	</section>
 	<section name="Maven2ProjectWizardArchifactPage">
 		<list key="package">
+			<item value="in.newton.employee_project"/>
 			<item value="in.newton.jsp_to_controller"/>
 			<item value="in.newton.employee_management"/>
 			<item value="in.newton.Test"/>
@@ -34,6 +36,7 @@
 			<item value="in.newton"/>
 		</list>
 		<list key="artifactId">
+			<item value="employee-project"/>
 			<item value="jsp-to-controller"/>
 			<item value="employee-management"/>
 			<item value="Test"/>
