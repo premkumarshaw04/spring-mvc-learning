@@ -147,3 +147,32 @@
 2026-12-18 13:07:37.781: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-18 13:07:37.781: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-18 13:43:08.207: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-18 17:49:03.341: [INFO] CurrentProfilePath: C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-18 17:49:03.341: [INFO] Profiles total count: 1
+2026-12-18 17:49:03.341: [INFO] Profile: name=Profile 1 path=C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T13:10:42.385Z
+2026-12-18 17:49:03.341: [INFO] LastUsedProfileDir: C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-18 17:49:03.341: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T13:10:42.385Z
+2026-12-18 17:49:03.341: [INFO] OnDoneLoading sync enabled: 0
+2026-12-18 17:49:03.341: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-18 17:49:03.341: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-18 17:49:03.341: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-18 17:49:19.912: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 12:44:09.451: [INFO] CurrentProfilePath: C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 12:44:09.451: [INFO] Profiles total count: 1
+2026-12-19 12:44:09.451: [INFO] Profile: name=Profile 1 path=C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T13:10:42.385Z
+2026-12-19 12:44:09.451: [INFO] LastUsedProfileDir: C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 12:44:09.451: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T13:10:42.385Z
+2026-12-19 12:44:09.451: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 12:44:09.451: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 12:44:09.451: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 12:44:09.451: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 12:44:48.506: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 12:47:33.966: [INFO] CurrentProfilePath: C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 12:47:33.966: [INFO] Profiles total count: 1
+2026-12-19 12:47:33.966: [INFO] Profile: name=Profile 1 path=C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T13:10:42.385Z
+2026-12-19 12:47:33.966: [INFO] LastUsedProfileDir: C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 12:47:33.966: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T13:10:42.385Z
+2026-12-19 12:47:33.966: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 12:47:33.966: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 12:47:33.966: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 12:47:33.966: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

@@ -7,7 +7,11 @@
 <title>Insert title here</title>
 </head>
 <body>
-	<h1>${name}</h1>
+	<!--  <h1>${name}</h1>
 	<h1>${dept}</h1>
+	-->
+	
+	
+	<h1>Result</h1>
 </body>
 </html>
