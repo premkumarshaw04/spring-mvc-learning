@@ -1,3 +1,5 @@
-2026/12/19-18:17:33.975 d8c Reusing MANIFEST C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/MANIFEST-000001
-2026/12/19-18:17:33.976 d8c Recovering log #3
-2026/12/19-18:17:33.977 d8c Reusing old log C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/000003.log 
+2026/12/21-17:49:52.248 39c0 Recovering log #3
+2026/12/21-17:49:52.248 39c0 Level-0 table #3: started
+2026/12/21-17:49:52.250 39c0 Level-0 table #3: 472 bytes OK
+2026/12/21-17:49:52.260 39c0 Delete type=0 #3
+2026/12/21-17:49:52.260 39c0 Delete type=3 #1

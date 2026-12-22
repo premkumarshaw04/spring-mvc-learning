@@ -1,3 +1,5 @@
-2026/12/19-18:17:33.860 c64 Reusing MANIFEST C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB/MANIFEST-000001
-2026/12/19-18:17:33.861 c64 Recovering log #3
-2026/12/19-18:17:33.862 c64 Reusing old log C:\Users\ps690\OneDrive\Desktop\Spring_MVC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB/000003.log 
+2026/12/21-17:49:52.168 21b8 Recovering log #3
+2026/12/21-17:49:52.169 21b8 Level-0 table #3: started
+2026/12/21-17:49:52.196 21b8 Level-0 table #3: 136 bytes OK
+2026/12/21-17:49:52.207 21b8 Delete type=0 #3
+2026/12/21-17:49:52.207 21b8 Delete type=3 #1
